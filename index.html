@@ -90,14 +90,14 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;letter-spacing:-.015em;line-height
     <div class="top"><div class="brand">Science Weekly Digest</div><div class="meta" id="issueMeta"></div></div>
     <div class="cover">
       <div>
-        <div class="kick">Editor's pick · Mathematics</div>
+        <div class="kick">Editor's pick · Astrophysics &amp; Space</div>
         <h1 id="pickTitle"></h1>
         <p id="pickBody"></p>
         <a class="go" href="#pick">Read the full story ↓</a>
       </div>
       <div>
-        <div class="fig" id="zfig" role="img" aria-label="The first twenty non-trivial zeros of the Riemann zeta function, all lying on the critical line where the real part equals one half."><svg id="zsvg"></svg></div>
-        <div class="figcap">The first 20 zeros of the zeta function sit exactly on the line Re(s) = ½. The hypothesis says all infinitely many do.</div>
+        <div class="fig" id="zfig" role="img" aria-label="Scale diagram of the asteroid Didymos, 730 metres across, and its moonlet Dimorphos, 151 metres across, orbiting about one kilometre away, with the flattened face left by NASA's DART impact."><svg id="zsvg"></svg></div>
+        <div class="figcap">Didymos and Dimorphos drawn to scale (orbit simplified). DART's 2022 impact flattened one face of the moonlet and shortened its orbit by about 33 minutes.</div>
       </div>
     </div>
   </div>
@@ -121,6 +121,129 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;letter-spacing:-.015em;line-height
 const SECS={space:"Astrophysics & Space",physics:"Physics",bio:"Biology & Life",health:"Health & Medicine",earth:"Earth & Climate",chem:"Chemistry & Materials",maths:"Mathematics",comp:"Computing & AI"};
 const ORDER=["maths","space","physics","bio","health","earth","chem","comp"];
 const ISSUES=[
+{no:2,date:"2026-11-29",range:"23–29 November 2026",
+pick:"hera",
+stories:[
+{id:"hera",sec:"space",title:"Hera finds a stadium-sized crater where NASA's DART probe hit an asteroid",date:"25 Nov",level:"Beginner",
+body:"In 2022, NASA deliberately crashed its DART spacecraft into Dimorphos, a 151-metre moonlet orbiting the 730-metre asteroid Didymos, to test whether an impact could nudge an asteroid off course. ESA's Hera spacecraft has now arrived and sent back the first close-ups of the aftermath. One face of Dimorphos has been flattened by a crater that spans the whole width of the moonlet, and the body is now tumbling chaotically as it orbits. Hera also spotted hundreds of previously unknown boulders, a few metres across, circling the pair. The spacecraft is currently 25–30 km away and will move in to about 13 km in December.",
+why:"DART shortened Dimorphos's orbit by about 33 minutes, far more than predicted. Hera's measurements will show why, which is exactly what planners need to know before relying on this technique to protect Earth.",
+caveat:"These are first-look images from far away. The crater's depth, the moonlet's mass and the reason for the strong deflection all await closer observations and the two CubeSats Hera will release in January.",
+img:["https://media.esa.int/global/public/common/misc/2026/11/402769/image-thumb__402769__social_share/hera-afc-dimorphos-crater-261107.78e81bb1.jpg","Dimorphos (right) beside Didymos, with the flattened DART impact face visible; Hera Asteroid Framing Camera, 7 November, from 29 km. Credit: ESA"],
+links:[["ESA","https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"],["ESA image","https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible"],["Physics World","https://physicsworld.com/a/close-up-images-reveal-giant-dart-impact-crater-on-asteroid-dimorphos/"]]},
+{id:"casa",sec:"space",title:"Webb reads the dust of Cassiopeia A to replay a star's final hours",date:"23 Nov",level:"Deep dive",
+body:"Cassiopeia A is the expanding wreckage of a massive star that exploded in our galaxy. A team led by Tea Temim of Columbia University used the James Webb Space Telescope's mid-infrared camera to map which kinds of dust formed in individual clumps of debris. Neighbouring regions turned out to be chemically very different, one dominated by silica and another by carbon. That pattern fits a 'shell merger', in which the star's inner burning layers churned together, possibly only hours before it blew up. A bright feature nicknamed the Green Monster turned out to be material the star shed earlier, not explosion debris.",
+why:"Massive stars seed galaxies with the dust that later builds planets, and what happens inside them just before they die is almost impossible to observe directly. Dust chemistry gives a rare fingerprint of those last moments.",
+caveat:"The shell-merger timing is an interpretation that relies on models of stellar interiors, supported by X-ray data from Chandra and XRISM, and it comes from a single remnant.",
+img:["https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2026/11/STScI-01M6PRXJ9A7S81CH1C9SJP1MB0.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg","Cassiopeia A in mid-infrared light. Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); image processing: Joseph DePasquale (STScI)"],
+links:[["NASA","https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/"],["Paper: ApJ Letters","https://doi.org/10.3847/2041-8213/aea901"]]},
+{id:"norma",sec:"space",title:"Part of a Milky Way 'spiral arm' may really be a shock wave from the galaxy's bar",date:"23 Nov",level:"Deep dive",
+body:"The Milky Way has a central bar, a long rotating block of stars that stirs the surrounding gas. University of Sydney researchers led by Hillary Davis compared large simulations of that gas with observations and found that the bar should drive a shock front, a zone where gas piles up and is squeezed. The predicted shock lines up closely with masers (natural microwave beacons from star-forming clouds) that astronomers had assigned to the Norma arm. The team suggests at least part of that 'arm' is the shock itself, and that here, unusually, the shock is helping new stars form. They estimate the bar reaches about 14,000 light-years from the centre and turns slowly.",
+why:"We live inside the Milky Way, so mapping its structure is hard. If the idea holds, it would redraw part of our galaxy's map and show that bars can switch star formation on, not just off.",
+caveat:"The authors call it a reinterpretation that needs confirming. It rests on simulations matched to a limited set of observations, and the bar's properties remain uncertain.",
+links:[["ScienceDaily / University of Sydney","https://www.sciencedaily.com/releases/2026/11/261122060329.htm"],["Paper: Nature Astronomy","https://doi.org/10.1038/s41550-026-03010-5"]]},
+{id:"sn26",sec:"space",title:"A nearby exploding star could solve a puzzle behind cosmic distances",date:"25 Nov",level:"Beginner",
+body:"On 2 November astronomers spotted SN 2026ahvu, a Type Ia supernova in the galaxy NGC 1433, roughly 50 million light-years away or closer. That is unusually near for this kind of explosion, and it was caught before reaching peak brightness. Type Ia supernovae happen when a white dwarf, the dense core left by a Sun-like star, gains extra mass and detonates, but nobody is sure where that mass comes from: a second white dwarf, or an ordinary companion star. A preprint from a Johns Hopkins-led team suggests this white dwarf was surprisingly young, under 100 million years old, and radio telescopes are now watching for clues to its partner.",
+why:"Type Ia supernovae are the 'standard candles' that revealed the universe's accelerating expansion. Understanding what triggers them makes those distance measurements more trustworthy.",
+caveat:"The young-age claim comes from a preprint that has not been peer-reviewed, and the trigger is still unknown.",
+links:[["Science News","https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf"],["Preprint: arXiv","https://doi.org/10.48550/arXiv.2611.09875"]]},
+{id:"escapade",sec:"space",title:"Twin Mars probes snap a farewell portrait of Earth",date:"23 Nov",level:"Beginner",
+body:"NASA's two small ESCAPADE spacecraft swung past Earth on 7 and 9 November, using our planet's gravity together with an engine burn to head for Mars. About three hours after its closest approach, one of them photographed the Western Hemisphere from roughly 62,000 km (38,500 miles) away with a camera built by Northern Arizona University. A commercial Earth-observing satellite also managed to photograph both probes as they flew by. The cruise to Mars takes about ten months.",
+why:"Once in orbit, the pair will measure how the solar wind strips gas from Mars's upper atmosphere, part of the story of how Mars lost most of its air and water. Using two spacecraft lets scientists watch changes from two places at once.",
+caveat:"These are engineering and test images. The science only begins after the probes reach Mars orbit.",
+img:["https://assets.science.nasa.gov/content/dam/science/missions/escapade/ESCAPADE-Earth-vis-color.jpg","Earth from an ESCAPADE spacecraft on 9 November 2026. Credit: NASA/UC Berkeley/Northern Arizona University"],
+links:[["NASA","https://science.nasa.gov/blogs/escapade/2026/11/23/nasas-escapade-captures-parting-images-of-earth-on-its-way-to-mars/"]]},
+{id:"eusi",sec:"physics",title:"A simple metal shows signs of 'p-wave' magnetism",date:"24 Nov",level:"Deep dive",
+body:"Physicists have long known two main kinds of magnetism: ferromagnets, whose atomic magnets all point the same way, and antiferromagnets, where they cancel out. A team of 38 researchers led from the Max Planck Institute for Chemical Physics of Solids in Dresden now reports evidence for a predicted third option, p-wave magnetism, in europium silicide. Between about 33 and 62 kelvin, the europium magnetic moments form a spiral with no overall magnetisation. Yet electrons travelling in opposite directions carry opposite spins, which the team measured with spin-resolved photoemission.",
+why:"Materials like this could, in principle, steer electron spins without any external magnetic field, a long-sought goal for low-power 'spintronic' electronics.",
+caveat:"The authors describe the data as consistent with p-wave magnetism rather than proof, it only appears well below room temperature, and the hoped-for applications have not been shown.",
+links:[["ScienceDaily / MPI CPfS","https://www.sciencedaily.com/releases/2026/11/261123005341.htm"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11295-9"]]},
+{id:"ultralight",sec:"physics",title:"New kinds of detector join the hunt for ultralight dark matter",date:"25 Nov",level:"Deep dive",
+body:"Dark matter appears to outweigh ordinary matter about five to one, but decades of searches for heavy particles have found nothing convincing. Quanta Magazine surveys a growing effort aimed at the opposite end of the scale: particles so light they would behave like a wave washing through the galaxy. Approaches include an atomic clock built on a thorium nucleus at TU Wien, a twin-cloud atom interferometer from Imperial College London, a tiny levitated magnet at Leiden University, and a decade of magnetometer data from Scotland. None has found dark matter, but each rules out parts of the possible range.",
+why:"If the long-favoured heavy particles keep failing to appear, these cheaper, tabletop-scale experiments may be where dark matter finally turns up, or where whole classes of theory are crossed off.",
+caveat:"Several of these are proof-of-concept results, larger versions such as a 100-metre interferometer at Fermilab are still being built, and a recent signal reported by the LZ experiment is widely doubted. This is a round-up feature: the papers it describes appeared earlier in 2026.",
+links:[["Quanta Magazine","https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"],["Paper: nuclear clock (Nature)","https://doi.org/10.1038/s41586-026-11084-4"],["Paper: atom interferometer (Nature)","https://doi.org/10.1038/s41586-026-10617-1"]]},
+{id:"grasshopper",sec:"bio",title:"Amber reveals grasshoppers that walked on water in the age of dinosaurs",date:"24 Nov",level:"Beginner",
+body:"Three pieces of 99-million-year-old amber hold wingless grasshoppers with short bodies and very long, thin legs. Researchers at the Nanjing Institute of Geology and Palaeontology named a new species, Hydrelcana zhangi, and placed it in a new family. The front legs carry water-repellent hairs and the hind legs end in leaf-shaped paddles. From the insects' estimated weight and how widely their feet spread, the team argues they could stand and move on the surface of water, held up by surface tension. One amber piece holds nine of them together.",
+why:"Only two other insect groups are known to have lived on water surfaces, so this suggests the lifestyle evolved independently at least three times. These grasshoppers were probably plant-eaters, unlike today's mostly predatory pond skaters.",
+caveat:"Nobody can watch a fossil walk: the water-walking, plant-eating and possible group behaviour are all inferences from anatomy.",
+links:[["Science News","https://www.sciencenews.org/article/extinct-grasshoppers-walked-on-water"],["Paper: Proc. R. Soc. B","https://doi.org/10.1098/rspb.2026.0751"]]},
+{id:"languages",sec:"bio",title:"Twenty-one languages, one shared code for meaning in the brain",date:"23 Nov",level:"Deep dive",
+body:"MIT neuroscientists led by Andrea Gregor de Varda and Evelina Fedorenko recorded brain activity while native speakers of 21 languages, from Afrikaans and Arabic to Tamil and Vietnamese, listened to passages from Alice in Wonderland. They used 'encoding models', which take the internal signals of multilingual AI language models and learn to predict brain responses. The models worked in every language. Strikingly, a model trained only on French speakers predicted brain responses to Vietnamese, a language it had never seen. Their analysis suggests the shared part relates to meaning rather than sound or grammar.",
+why:"It supports the idea that the brain's language network handles meaning in a broadly universal way, whatever language carries it.",
+caveat:"Data for some languages are limited, everyone did the same story-listening task, and the 'meaning' interpretation is hedged by the authors.",
+links:[["MIT News","https://news.mit.edu/2026/many-languages-one-common-neural-code-1123"],["Paper: Nature Neuroscience","https://doi.org/10.1038/s41593-026-02523-6"]]},
+{id:"eagles",sec:"bio",title:"Eagles may hunt prey as heavy as an adult baboon",date:"24 Nov",level:"Beginner",
+body:"On the Ennedi Plateau in Chad, a team led by Cat Hobaiter of the University of St Andrews examined the remains of adult male olive baboons weighing an estimated 22–26 kg. Three skulls had punctures through the eye sockets and two had gashes across the shoulder blades, marks the team links to the talons of Verreaux's eagles, birds of about 5 kg. That is roughly twice the weight of the largest primate previously known to fall to a bird of prey. Living baboons there react to these eagles but not to other raptors.",
+why:"Early human relatives such as Australopithecus were about baboon-sized, which strengthens the old idea that the famous Taung Child skull's damage came from an eagle.",
+caveat:"No attack was actually seen, other causes of the wounds can't be completely ruled out, and links to human evolution are speculative.",
+links:[["Science News","https://www.sciencenews.org/article/eagles-prey-adult-baboon-human-ancestor"],["Paper: Am. J. Biol. Anthropol.","https://doi.org/10.1002/ajpa.70377"]]},
+{id:"deepsea",sec:"bio",title:"Deep-sea fish and shrimp carry genetic warning signs",date:"26 Nov",level:"Deep dive",
+body:"Florida International University researchers sequenced DNA from 486 animals collected in the Gulf of Mexico between 2011 and 2023: three lanternfish species and two deep-sea shrimps. All five had genetic features linked to higher extinction risk, including small 'effective population sizes', meaning relatively few individuals are passing on their genes. One lanternfish lost about 8% of its genetic diversity over the 12 years. Climate models project that four of the species could lose up to 70% of their suitable habitat by 2100.",
+why:"These small animals are vast in number and feed fish, squid and whales, so a quiet decline in the deep could ripple through ocean food webs.",
+caveat:"The study covers five species in one region, the habitat losses are projections, and it does not show that the 2010 Deepwater Horizon spill caused the genetic changes.",
+links:[["ScienceDaily / FIU","https://www.sciencedaily.com/releases/2026/11/261125045249.htm"],["Paper: Nature Communications","https://doi.org/10.1038/s41467-026-79098-0"]]},
+{id:"antidote",sec:"health",title:"A drug-plus-antidote trick could revive antibiotics too toxic to use",date:"27 Nov",level:"Deep dive",
+body:"Many molecules that kill bacteria are rejected because they also harm human cells. Sangeeta Bhatia's MIT team tried a two-part fix with calicheamicin, a potent cancer-drug ingredient. They attached it to a protein that carries it to infections, where an enzyme released by immune cells cuts it free. A second engineered protein circulates in the blood as an antidote, mopping up any drug that escapes. In mice with Pseudomonas or Staphylococcus pneumonia, the combination cleared infections without signs of liver damage, and in the lab it killed MRSA, E. coli and Klebsiella.",
+why:"Antibiotic resistance is rising faster than new drugs arrive. A general way to make toxic compounds safe could reopen a large pool of rejected candidates.",
+caveat:"It has only been tested in mice and lab dishes, with one drug and one type of infection. Without the antidote, liver damage was still too high.",
+links:[["MIT News","https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127"],["Paper: Nature Communications","https://doi.org/10.1038/s41467-026-78959-y"]]},
+{id:"iga",sec:"health",title:"A gut antibody acts as a brake on colon cancer, at least in mice",date:"24 Nov",level:"Deep dive",
+body:"Immunoglobulin A (IgA) is the most abundant antibody in the gut. Rockefeller University researchers found that mice lacking it grew more than twice as many colon tumours as normal mice, and that giving IgA by mouth removed the extra risk. IgA appears to bind a receptor called DMBT1 on the cells lining the gut and slow their division. Without it, signs of runaway cell growth appeared even before tumours did.",
+why:"About 1 in 500 people in the US have IgA deficiency, which is linked to higher colorectal cancer risk. The pathway could become a target for people who have had polyps removed, a stage where there is currently no preventive treatment.",
+caveat:"The evidence is from mice. It does not show that IgA or probiotics prevent colon cancer in people, and the authors call the probiotic idea very speculative.",
+links:[["ScienceDaily / Rockefeller University","https://www.sciencedaily.com/releases/2026/11/261123005348.htm"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11264-2"]]},
+{id:"challenger",sec:"earth",title:"Explosive volcanoes found near the deepest point in the ocean",date:"23 Nov",level:"Beginner",
+body:"Challenger Deep, in the Mariana Trench, is about 11,000 metres down. Using the remotely operated vehicle Jason, a team led by Robert Stern of the University of Texas at Dallas explored the trench's flank below 6,000 metres and found rocks from explosive eruptions, the deepest such deposits known on Earth. They sit only about 100 km from the trench, unusually close for this kind of volcanism. The team proposes that the Pacific Plate bends especially sharply as it dives into the trench here, which could explain both the nearby volcanoes and the trench's record depth.",
+why:"It offers a physical reason why this particular spot is the deepest place in the ocean, and hints at a new kind of deep-sea eruption.",
+caveat:"The researchers stress the ideas are unverified, and they can't yet say for sure the eruptions were truly explosive.",
+links:[["Science News","https://www.sciencenews.org/article/ocean-deepest-spot-explained-challenger"],["Physics World","https://physicsworld.com/a/traces-of-deepest-known-explosive-volcanism-found-near-the-challenger-deep/"],["Paper: Frontiers in Earth Science","https://doi.org/10.3389/feart.2026.1929806"]]},
+{id:"peat",sec:"earth",title:"Peatlands drained centuries ago are still warming the planet",date:"25 Nov",level:"Beginner",
+body:"Peatlands cover only 3–4% of the land but hold about 30% of the world's soil carbon. When they are drained for farming or forestry, the exposed peat slowly rots and releases carbon dioxide for centuries. An MIT-led team, including researchers from the University of Leicester and the UK Centre for Ecology and Hydrology, built a new record of drainage from 1800 to 2020. They estimate that draining about 0.5% of Earth's land has caused around 2.7% of human-made warming so far. Even if no more peat is drained, keeping existing drained areas dry could nearly double their warming contribution by 2100.",
+why:"Rewetting drained peat is one of the cheaper ways to avoid future warming, and the UK has large areas of degraded peatland.",
+caveat:"The figures come from models, and rewetting can't undo warming already caused. It only avoids more.",
+links:[["MIT News","https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11339-0"]]},
+{id:"tectonics",sec:"earth",title:"A vanishing chemical signal may date the start of plate tectonics",date:"28 Nov",level:"Deep dive",
+body:"Curtin University geologists searched the chemistry of thousands of rocks spanning almost four billion years. They found a signature linked to a pool of crust formed around 4 billion years ago that shows up in rocks older than 2.5 billion years, then disappears and never returns. The team reads this as the moment that ancient crust was finally recycled away, as the planet shifted toward modern plate tectonics with large-scale recycling of crust.",
+why:"When plate tectonics began is one of geology's biggest open questions, and it affects how Earth's climate, oceans and life developed.",
+caveat:"The timing is inferred from the absence of one signal rather than seen directly, and the paper came out on 11 November, a little before this week.",
+links:[["ScienceDaily / Curtin University","https://www.sciencedaily.com/releases/2026/11/261128193114.htm"],["Paper: Proc. R. Soc. A","https://doi.org/10.1098/rspa.2026.0587"]]},
+{id:"cages",sec:"chem",title:"Molecular cages screened by the dozen point the way to better catalysts",date:"25 Nov",level:"Deep dive",
+body:"Molecular cages are tiny hollow structures that can trap other molecules and speed up their reactions, a bit like an enzyme's pocket. Chemists usually make and test them one at a time. A team from the Universities of Birmingham, Edinburgh and Oxford built a fast way to assemble and test 30 palladium-based cages in one study, then used machine learning to link structure to performance. The best cages were over 10,000 times more active than the worst. Compact, rigid cages did best, and the arrangement of the metal atoms mattered more than the size of the cavity.",
+why:"Design rules like these could help chemists build catalysts that cut energy use and waste in making medicines, farm chemicals and materials.",
+caveat:"It covers one family of cages and one test reaction, and turning the lessons into industrial catalysts is still ahead.",
+links:[["University of Birmingham release (EurekAlert)","https://www.eurekalert.org/news-releases/1153447"],["Paper: JACS","https://doi.org/10.1021/jacs.6c11940"]]},
+{id:"rhshort",sec:"maths",title:"The computer proof of the Riemann hypothesis shrinks from 17 million lines to 76,000",date:"25 Nov",level:"Deep dive",
+body:"Last week's issue reported Levent Alpöge's claimed proof of the Riemann hypothesis, written with an AI in the proof language Lean and about 17 million lines long. On 25 November, Anthropic researcher Luke Sernau and colleagues released a compact version of the same five theorems at about 76,000 lines, plus a more readable edition of about 300,000. Waterloo mathematician Michael Rubinstein reports that all 794 files compile and that six independent proof-checking kernels accepted it, and MIT's Andrew Sutherland reached the same verdict. A rival human-written proof by Alessandro Masullo has drawn objections and is not accepted.",
+why:"A proof more than 200 times shorter is far more realistic for people to read, which is the step needed to understand why the hypothesis is true.",
+caveat:"Machine checks confirm the logic, but no mathematician has yet worked through the argument, Rubinstein's own human-readable write-ups don't yet stand alone, and nothing has been refereed. Bias note: this digest is written by Claude, the Anthropic AI involved, so this summary relies on independent checkers and reporting.",
+links:[["Michael Rubinstein (Waterloo): checks","https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"],["Tech Times","https://www.techtimes.com/articles/331657/20261127/riemann-hypothesis-proof-claim-shrinks-76000-lines-code-no-mathematician-has-read-it.htm"]]},
+{id:"slic",sec:"comp",title:"A laptop-sized AI learns to design analogue chips",date:"23 Nov",level:"Deep dive",
+body:"Analogue circuits, which handle real-world signals such as radio and power, are still largely designed by hand by scarce specialists. MIT researchers built SLIC, a language model with a few billion parameters, small enough to run on a laptop. It first imitated design examples produced by a much larger AI, then improved by practising: proposing circuits, simulating them and refining them, with rewards based on whether the circuit met its targets. The team reports it beat open-weight frontier models and came close to a leading commercial one, including on circuit types it hadn't seen.",
+why:"Cheap, local AI design tools could speed up a slow and expensive part of chipmaking, and keep sensitive designs off the cloud.",
+caveat:"It's a conference paper (NeurIPS 2026) posted as a preprint, the press release gives no benchmark numbers, and the work was partly funded by chip companies.",
+links:[["MIT News","https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123"],["Preprint: arXiv","https://doi.org/10.48550/arXiv.2611.13452"]]},
+{id:"swahili",sec:"comp",title:"Why voice AI still stumbles over everyday Kenyan speech",date:"24 Nov",level:"Beginner",
+body:"Swahili is spoken by more than 200 million people, and speech-recognition systems now score well on recordings of volunteers reading Swahili aloud, with one 2026 preprint reporting about 3% word errors. IEEE Spectrum reports that real Kenyan conversation is different: noisy, overlapping and full of code-switching into English and Sheng, a street language understood by about 60% of Kenyans. Large new datasets are arriving, including 9,000 hours across 18 African languages from the Gates-backed African Next Voices project and Google's 11,000-hour Waxal corpus, but researchers say variety matters as much as volume.",
+why:"Voice assistants are becoming a gateway to banking, farming advice and health information, so systems that fail on how people actually talk leave millions out.",
+caveat:"Much of the evidence about commercial assistants is anecdotal, and headline accuracy scores hide big differences across dialects and settings. Bias note: Claude, which writes this digest, is among the assistants mentioned in the original article.",
+links:[["IEEE Spectrum","https://spectrum.ieee.org/swahili-speech-recognition"]]}
+],
+sky:{intro:"Dark evenings continue, with sunset around 3:55pm in London. The Moon is waning this week, so evenings are moonless and good for deep-sky viewing. Times are GMT for London.",
+rows:[
+["All week","Uranus in Taurus","Just past opposition and up all night near the Pleiades. At about magnitude 5.7 it's a binocular target: a faint, steady greenish 'star'."],
+["Evenings","Saturn in the south","The steady golden point in the southern sky after dark. Any small telescope shows its rings."],
+["Tue 1 Dec","Last-quarter Moon","Exactly half-lit at 6:08am. It rises around midnight, leaving the evenings dark."],
+["Thu 3 Dec","Europa Clipper flies past Earth","NASA's Jupiter-bound probe passes about 3,200 km above Earth for a gravity boost. It is far too faint to see without a telescope."],
+["Fri 4 Dec","Geminids begin","The year's richest meteor shower becomes active. It peaks on the night of 13–14 December, when the crescent Moon sets early."],
+["4–5 Dec","Moon, Venus and Spica","Before dawn (around 6:45am), look low in the south-east for the crescent Moon near brilliant Venus and the star Spica."],
+["Wed 9 Dec","New Moon","At 12:52am. The darkest skies of the month: a good week for the Andromeda galaxy and the Orion Nebula."]],
+tip:"Tip: binoculars braced on a wall or fence show far more than you'd expect. Try sweeping slowly along the Milky Way through Cassiopeia, the home of this week's Webb supernova remnant."},
+photo:{title:"A barred spiral that looks like home",date:"24 Nov",
+body:"This ESA/Hubble Picture of the Month shows NGC 4394, a barred spiral galaxy about 55 million light-years away in Coma Berenices, one of more than 1,000 galaxies in the Virgo Cluster. We see it face-on, which gives a sense of how our own barred Milky Way might look from outside. About 65% of nearby spirals have bars like this. The image adds newer Hubble data from a programme that dates star clusters to study how crowded clusters shut down star formation.",
+credit:"ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+url:"https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",img:"https://assets.science.nasa.gov/content/dam/science/missions/hubble/galaxies/spiral/Hubble_NGC4394_potm2611a.jpg"},
+note:"Every story was checked against its source on 29 November 2026. Summaries are written in our own words. Follow the links for the full articles and the original research."},
+
 {no:1,date:"2026-11-26",range:"19–26 November 2026",
 pick:"riemann",
 stories:[
@@ -259,23 +382,26 @@ document.getElementById("skyIntro").textContent=cur.sky.intro;
 document.getElementById("skyTip").textContent=cur.sky.tip;
 document.getElementById("skyRows").innerHTML=cur.sky.rows.map(r=>`<li><span class="d">${esc(r[0])}</span><span><b>${esc(r[1])}</b>${esc(r[2])}</span></li>`).join("");
 const p=cur.photo;
-document.getElementById("photoBody").innerHTML=`<h3 style="font-size:22px;margin:4px 0 8px">${esc(p.title)}</h3><p>${esc(p.body)}</p><p class="small">Image credit: ${esc(p.credit)}. Released ${esc(p.date)}. <span id="illusNote" hidden>The real image could not load, so an illustration is shown; open the link to see it.</span></p><div class="links" style="--c:var(--space)"><a href="${esc(p.url)}" target="_blank" rel="noopener">See the full ALMA image at ESO ↗</a></div>`;
+document.getElementById("photoBody").innerHTML=`<h3 style="font-size:22px;margin:4px 0 8px">${esc(p.title)}</h3><p>${esc(p.body)}</p><p class="small">Image credit: ${esc(p.credit)}. Released ${esc(p.date)}. <span id="illusNote" hidden>The real image could not load, so an illustration is shown; open the link to see it.</span></p><div class="links" style="--c:var(--space)"><a href="${esc(p.url)}" target="_blank" rel="noopener">See the full image ↗</a></div>`;
 const past=ISSUES.slice(1);
 document.getElementById("archList").innerHTML=past.length?past.map(iss=>`<details><summary>Issue ${iss.no} · ${esc(fmt(iss.date))} · ${iss.stories.length} stories</summary>${secHtml(iss)}</details>`).join(""):`<p>This is the first issue. Next Sunday's issue will appear above, and this one will move here.</p>`;
 document.getElementById("footNote").textContent=cur.note+" Science Weekly Digest is compiled by Claude every Sunday morning and published at customroaming.github.io/science-weekly.";
-/* zeta zeros chart */
-const Z=[14.1347,21.0220,25.0109,30.4249,32.9351,37.5862,40.9187,43.3271,48.0052,49.7738,52.9703,56.4462,59.3470,60.8318,65.1125,67.0798,69.5464,72.0672,75.7047,77.1448];
+/* Didymos–Dimorphos scale diagram (Editor's pick, Issue 2) */
 const s=document.getElementById("zsvg");
-const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const L=34,R=W-14,T=20,B=H-34;const x=t=>L+(t/80)*(R-L);const y=r=>B-((r+0.5)/2)*(B-T);
-let g=`<rect x="${L}" y="${y(1)}" width="${R-L}" height="${y(0)-y(1)}" fill="#1b2240"/>`;
-g+=`<line x1="${L}" x2="${R}" y1="${y(0)}" y2="${y(0)}" stroke="#3a4470"/><line x1="${L}" x2="${R}" y1="${y(1)}" y2="${y(1)}" stroke="#3a4470"/>`;
-g+=`<line x1="${L}" x2="${R}" y1="${y(.5)}" y2="${y(.5)}" stroke="#ffcf5a" stroke-width="1.5" stroke-dasharray="5 4"/>`;
-let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;for(let i=0;i<60;i++){g+=`<circle cx="${(rnd()*W).toFixed(1)}" cy="${(rnd()*H).toFixed(1)}" r="${(rnd()*1.1+.3).toFixed(2)}" fill="#f3efe2" opacity="${(rnd()*.5+.15).toFixed(2)}"/>`}
-g+=Z.map((t,i)=>`<circle class="zero" style="animation-delay:${(i*.15).toFixed(2)}s" cx="${x(t).toFixed(1)}" cy="${y(.5)}" r="${W<520?4:5.5}" fill="#ffcf5a"/>`).join("");
-const step=W<520?20:10;for(let t=0;t<=80;t+=step)g+=`<text x="${x(t)}" y="${B+20}" fill="#9aa0b8" font-size="13" text-anchor="middle">${t}</text>`;
-g+=`<text x="${R}" y="${y(1)-8}" fill="#c9cde0" font-size="13" text-anchor="end">critical strip, 0 &lt; Re(s) &lt; 1</text>`;
-g+=`<text x="${L+4}" y="${y(.5)-10}" fill="#ffcf5a" font-size="14">Re(s) = ½</text>`;
-g+=`<text x="${L}" y="${B+20}" fill="#9aa0b8" font-size="13" text-anchor="start" dx="-28">Im</text>`;
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+let g="";let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;for(let i=0;i<70;i++){g+=`<circle cx="${(rnd()*W).toFixed(1)}" cy="${(rnd()*H).toFixed(1)}" r="${(rnd()*1.1+.3).toFixed(2)}" fill="#f3efe2" opacity="${(rnd()*.5+.15).toFixed(2)}"/>`}
+/* scale: metres to px; Didymos 730 m, Dimorphos 151 m, orbit radius ~1,190 m (centre to centre) */
+const pad=W<520?18:30;const k=Math.min((W-2*pad)/(1190+365+151),(H-100)/762);
+const cx=(W-1630*k)/2+365*k,cy=H/2-8;const rx=1190*k,ry=rx*0.32;
+g+=`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#3a4470" stroke-dasharray="4 5"/>`;
+g+=`<circle cx="${cx}" cy="${cy}" r="${365*k}" fill="#8a8170"/><circle cx="${cx-365*k*.3}" cy="${cy-365*k*.3}" r="${365*k*.55}" fill="#a39a88" opacity=".5"/>`;
+const mx=cx+rx,my=cy,mr=Math.max(75.5*k,4);
+g+=`<circle cx="${mx}" cy="${my}" r="${mr}" fill="#b3a993"/><line x1="${mx-mr*.95}" y1="${my-mr*.35}" x2="${mx-mr*.95}" y2="${my+mr*.35}" stroke="#ffcf5a" stroke-width="2.5"/>`;
+g+=`<path d="M${mx-mr-4} ${my+2} L${mx-mr-30} ${my+26}" stroke="#ffcf5a" stroke-width="1.2" fill="none"/><text x="${mx-mr-32}" y="${my+40}" fill="#ffcf5a" font-size="13" text-anchor="end">DART impact face</text>`;
+g+=`<text x="${cx}" y="${cy+365*k+20}" fill="#c9cde0" font-size="13" text-anchor="middle">Didymos · 730 m</text>`;
+g+=`<text x="${mx+mr}" y="${my-mr-12}" fill="#c9cde0" font-size="13" text-anchor="end">Dimorphos · 151 m</text>`;
+g+=`<text x="${cx+rx*0.55}" y="${cy-ry-12}" fill="#9aa0b8" font-size="13" text-anchor="middle">orbit ≈ 1 km from Didymos</text>`;
+const bar=500*k;g+=`<line x1="${pad}" x2="${pad+bar}" y1="${H-14}" y2="${H-14}" stroke="#9aa0b8" stroke-width="2"/><text x="${pad+bar+8}" y="${H-10}" fill="#9aa0b8" font-size="12">500 m</text>`;
 s.innerHTML=g};
 const ro=new ResizeObserver(draw);ro.observe(s);draw();
 /* Mira illustration */
