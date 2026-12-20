@@ -90,14 +90,14 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;letter-spacing:-.015em;line-height
     <div class="top"><div class="brand">Science Weekly Digest</div><div class="meta" id="issueMeta"></div></div>
     <div class="cover">
       <div>
-        <div class="kick">Editor's pick · Astrophysics &amp; Space</div>
+        <div class="kick">Editor's pick · Physics</div>
         <h1 id="pickTitle"></h1>
         <p id="pickBody"></p>
         <a class="go" href="#pick">Read the full story ↓</a>
       </div>
       <div>
-        <div class="fig" id="zfig" role="img" aria-label="Scale diagram: two supermassive black holes in MG B2016+112, each at least 10 million solar masses, about 570 light-years apart as seen on the sky, compared with the roughly 100 light-years they would need to be inside to be gravitationally bound."><svg id="zsvg"></svg></div>
-        <div class="figcap">The closest confirmed pair of supermassive black holes, in the lensed system MG B2016+112, drawn to a straight-line scale in light-years. Sizes of the dots are not to scale.</div>
+        <div class="fig" id="zfig" role="img" aria-label="Bar chart of the highest superconducting temperatures under extreme pressure: the previous record, lanthanum-hydrogen, at about 250 kelvin (minus 23 degrees Celsius), and the new lanthanum-scandium-hydrogen compound at about 270 kelvin (minus 3 degrees Celsius), just below the freezing point of water at 273 kelvin. One team sometimes saw signs at 287 kelvin, which is disputed."><svg id="zsvg"></svg></div>
+        <div class="figcap">The new record for superconductivity compared with the old one, on a scale starting at absolute zero. Both materials work only when crushed to extreme pressure.</div>
       </div>
     </div>
   </div>
@@ -121,6 +121,133 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;letter-spacing:-.015em;line-height
 const SECS={space:"Astrophysics & Space",physics:"Physics",bio:"Biology & Life",health:"Health & Medicine",earth:"Earth & Climate",chem:"Chemistry & Materials",maths:"Mathematics",comp:"Computing & AI"};
 const ORDER=["maths","space","physics","bio","health","earth","chem","comp"];
 const ISSUES=[
+{no:5,date:"2026-12-20",range:"14–20 December 2026",
+pick:"lasch",
+stories:[
+{id:"lasch",sec:"physics",title:"A superconductor that works at almost 0°C breaks the temperature record",date:"16 Dec",level:"Beginner",
+body:"Superconductors carry electricity with no resistance, but they normally need deep cold. Three independent teams, two at Jilin University in China and one at the Max Planck Institute for the Structure and Dynamics of Matter in Hamburg, now report that a compound of lanthanum, scandium and hydrogen superconducts at up to about 270 kelvin, or −3°C, when crushed to extreme pressure. The previous record, held by a lanthanum–hydrogen compound, was around 250 K (−23°C). One Jilin team sometimes saw signs of superconductivity as high as 287 K, about 14°C. Theorists had predicted in 2024 that adding scandium would push the temperature up.",
+why:"A superconductor that works in everyday conditions is one of physics' great goals. This is the closest yet on temperature, and three groups reporting it at once makes the claim much stronger than a single result would be.",
+caveat:"The enormous pressure rules out most practical uses. The samples are tiny, so the teams could not show the classic magnetic signature, the Meissner effect, directly, and they disagree on the 287 K result and on details of the structure. High-pressure superconductivity has a history of results that proved hard to reproduce.",
+links:[["Science News","https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"],["Paper 1: Nature (Song et al.)","https://doi.org/10.1038/s41586-026-11438-y"],["Paper 2: Nature (Wu et al.)","https://doi.org/10.1038/s41586-026-11437-z"],["Paper 3: Nature (Du et al.)","https://doi.org/10.1038/s41586-026-11367-w"]]},
+{id:"loopcurrents",sec:"physics",title:"Single cobalt atoms reveal tiny currents circling inside a crystal",date:"16 Dec",level:"Deep dive",
+body:"In some metals whose atoms form a 'kagome' pattern, like a woven basket, physicists suspect that electrons spontaneously flow in minute closed loops. Evidence has been hard to pin down. A team including the Karlsruhe Institute of Technology placed individual cobalt atoms on a metal made of caesium, vanadium and antimony and probed them with a scanning tunnelling microscope. Below 30 K an extra signal appeared around the cobalt that did not show up with non-magnetic impurities. Calculations suggest it arises because the cobalt locally weakens the loop currents around it.",
+why:"Loop currents have been proposed as an unusual form of order in quantum materials, and a way to see their effects atom by atom gives theorists something concrete to test.",
+caveat:"The measurement does not show the currents directly: the interpretation leans on theory and simulation. 'The strongest evidence to date' is the description of one of the physicists involved, and the paper itself appeared on 4 December.",
+links:[["KIT release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156336"],["Paper: Nature Physics","https://doi.org/10.1038/s41567-026-03498-8"]]},
+{id:"pristine",sec:"space",title:"The most chemically pristine galaxy ever seen turns up by accident",date:"16 Dec",level:"Beginner",
+body:"The Big Bang made almost nothing but hydrogen and helium; heavier elements had to be forged in stars. Astronomers using the Gemini South telescope in Chile have found a galaxy, UMP-DLA-1, that has barely started that process. Seen when the universe was 1.1 billion years old, its carbon is about 11,000 times scarcer than in our Solar System, and it probably holds fewer than 10,000 stars, against at least 100 billion in the Milky Way. The team, co-led by Sarah Bosman and Frederick Davies, spotted it by chance because it lies in front of a bright quasar, whose light carries the imprint of the galaxy's gas.",
+why:"Gas this clean should preserve the chemical fingerprints of some of the very first generations of stars, which nobody has observed directly.",
+caveat:"The galaxy itself is too faint to see, so everything is inferred from how its gas absorbs the quasar's light, and the star count is an estimate. The link to the earliest stars is the team's proposed interpretation.",
+links:[["NOIRLab release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156074"],["ScienceDaily","https://www.sciencedaily.com/releases/2026/12/261217005624.htm"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11349-y"]]},
+{id:"exomoons",sec:"space",title:"Webb spots three possible newborn moons around a giant world in Orion",date:"14 Dec",level:"Deep dive",
+body:"The James Webb Space Telescope stared at the Orion Nebula Cluster for 36 hours, watching several hundred young objects for changes in brightness. One of them, STORM 58, a world of about 8.5 Jupiter masses, dimmed four times in ways that could be moons passing in front of it. The team, led by Mary Anne Limbach at the University of Michigan, suggests three candidate moons with orbits ranging from under a day to about five days. The survey, which covers objects only about a million years old, also recorded 13 flare-like events and 25 objects that dip in brightness, perhaps because of dust.",
+why:"No moon outside our Solar System has been firmly confirmed. Catching some so young would show how moon systems like Jupiter's take shape.",
+caveat:"These are candidates, not discoveries. The authors say the passing moons need to be confirmed, and young objects vary in brightness for many other reasons.",
+links:[["Universe Today","https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion"],["Paper: ApJ Letters","https://doi.org/10.3847/2041-8213/aec003"]]},
+{id:"deadgalaxy",sec:"space",title:"The youngest known 'dead' galaxy turns out to be surrounded by gas",date:"14 Dec",level:"Deep dive",
+body:"RUBIES-UDS-QG-z7 had already stopped making stars when the universe was just 700 million years old, about 5% of its present age. Astronomers assumed such galaxies die because they run out of gas. Using the ALMA array in Chile, a team led by Francesco Valentino of the Cosmic Dawn Center found that gas is still there. Most of it sits in a vast cloud reaching some 40 times farther out than the stars, and it is moving away from the galaxy. The team thinks it is unlikely to escape for good and could one day fall back in.",
+why:"Massive galaxies that switched off this early are difficult to explain. Finding the missing fuel pushed outwards, rather than used up, is an important clue to what shut them down.",
+caveat:"What drove the gas out is unknown: a past outburst from a central black hole is only a suspect, and the paper calls its evidence for outflow tentative. ESO first announced the result on 10 December.",
+img:["https://cdn.eso.org/images/screen/eso2615a.jpg","RUBIES-UDS-QG-z7 and the region around it. Credit: ALMA(ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al."],
+links:[["Universe Today","https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars"],["ESO","https://www.eso.org/public/news/eso2615/"],["Paper: Astronomy & Astrophysics","https://doi.org/10.1051/0004-6361/202661551"]]},
+{id:"v3101",sec:"space",title:"A white dwarf feeding on a brown dwarf that was never a proper star",date:"16 Dec",level:"Deep dive",
+body:"V3101 Cyg is a pair of small, dim objects about 353 light-years away, where a dead star called a white dwarf pulls material off its companion. In 2019 amateur astronomer Hideo Nishimura noticed it flare to roughly 10,000 times its normal brightness. Sergio Ramírez and colleagues at the University of Warwick have now used Hubble to weigh the pair: about 0.47 solar masses for the white dwarf and 43 Jupiter masses for its partner. Companions in these systems usually start as ordinary stars and are whittled down, but models of that route did not fit. The numbers work if the companion was a brown dwarf, too light to burn hydrogen, from the start.",
+why:"Theorists had long predicted that such pairs could form this way but lacked a convincing example. It also shows how an amateur's alert can lead to a significant result.",
+caveat:"The authors call it the best candidate so far, not final proof. The conclusion depends on stellar-evolution models and on a single system.",
+links:[["Universe Today","https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair"],["Paper: Nature Astronomy","https://www.nature.com/articles/s41550-026-03028-9"]]},
+{id:"freggs",sec:"space",title:"Hubble pictures two cosmic 'frEGGs' being sculpted by starlight",date:"15 Dec",level:"Beginner",
+body:"A new Hubble image shows two tadpole-shaped clumps of gas and dust in the Northern Coalsack, a dark nebula in the constellation Cygnus. Astronomers call them frEGGs, short for free-floating evaporating gaseous globules. Fierce radiation from two very bright, hot stars has blown away the thinner gas nearby, leaving only these dense knots with long tails. Inside such knots, new stars can be forming, hidden by the dust. The picture comes from a Hubble programme led by Raghvendra Sahai that looked at about two dozen of these objects.",
+why:"frEGGs show that massive stars can both destroy and shelter the raw material for new stars, which helps explain how small stars form in harsh neighbourhoods.",
+caveat:"This is an image release rather than a new research paper. How important frEGGs are to star formation overall is still an open question, and they probably account for only a small share of stars.",
+img:["https://assets.science.nasa.gov/content/dam/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg","Two frEGGs in the Northern Coalsack Nebula. Credit: NASA, ESA/Hubble, and R. Sahai"],
+links:[["NASA Science","https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"],["Universe Today","https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs"]]},
+{id:"wormdna",sec:"bio",title:"This worm throws away 61% of its DNA as an embryo",date:"17 Dec",level:"Beginner",
+body:"Almost every cell in an animal's body normally carries the same full set of DNA. The tiny worm Auanema rhodense breaks that rule spectacularly. Researchers at the University of Warwick, the Wellcome Sanger Institute and Stanford found that most of its body cells cut up and discard about 61% of the genome early in development, starting when the embryo has just 12 cells. Only the cells that make eggs and sperm keep the complete 180-million-letter version. The cuts fall at 28 places and turn 7 chromosomes into 14, yet the discarded section holds only 3% of the worm's genes.",
+why:"Related worms known to trim their DNA lose only about 0.6–2.3%. Such an extreme case offers a way to study how cells can cut up their own genome safely.",
+caveat:"Nobody yet knows why the worm does this. One idea, involving its sex chromosomes, has not been tested.",
+links:[["University of Warwick release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156455"],["Paper: PNAS","https://doi.org/10.1073/pnas.2632821123"]]},
+{id:"priapulid",sec:"bio",title:"Seafloor worms have kept their chromosomes almost intact for 450 million years",date:"16 Dec",level:"Deep dive",
+body:"Priapulids are burrowing marine worms that first appeared around 540 million years ago; only 22 species survive. A team led from Queen Mary University of London produced the first chromosome-level genomes for two of them, whose lineages split about 450 million years ago. One has 13 chromosomes and the other 14, and eight still match one to one. The genomes also carry signs that an ancestor once duplicated its entire genome. That makes the worms a useful reference point for insects, roundworms and other moulting animals, whose genomes have been reshuffled far more.",
+why:"Slow-changing genomes act like a time capsule, helping biologists work out what the ancestor of the enormous group that includes insects and spiders looked like genetically.",
+caveat:"Only two species were sequenced to this standard. The researchers say it is unclear why these worms changed so little, and suggest a mix of lifestyle, generation time and development.",
+links:[["Queen Mary University of London release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156268"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11425-3"]]},
+{id:"seaweed",sec:"bio",title:"A 'living fossil' seaweed that barely changed may struggle in warmer seas",date:"16 Dec",level:"Beginner",
+body:"The red seaweed Ahnfeltia belongs to a lineage about 500 million years old, yet only three species exist today, all in water cooler than 14°C. Scientists led by the University of East Anglia and Sungkyunkwan University in South Korea studied its genome to find out how it stayed so similar for so long. Their genetic evidence suggests the group was once much more widespread, before the supercontinent Pangaea broke up about 200 million years ago. The same stability that served it well may leave it poorly equipped to adapt as the oceans warm.",
+why:"Species that evolve slowly could be among the first to run into trouble with rapid climate change, so this seaweed might act as an early warning.",
+caveat:"There are no fossils to confirm the ancient spread, which is inferred from DNA. The risk from warming is a reasoned expectation, not an observed decline.",
+links:[["University of East Anglia release (EurekAlert!)","https://www.eurekalert.org/news-releases/1155768"],["Paper: Science Advances","https://doi.org/10.1126/sciadv.aej1796"]]},
+{id:"tamiflu",sec:"health",title:"Common flu drug does not help the sickest patients, trial finds",date:"16 Dec",level:"Beginner",
+body:"Oseltamivir, best known as Tamiflu, is widely given to people with flu in intensive care, though good trial evidence was lacking. The REMAP-CAP trial, led by Monash University, randomly assigned 442 critically ill flu patients at 139 sites in 18 countries to receive it or not. Within 90 days, 62 of 317 patients given the drug had died, nearly 20%, compared with 17 of 124 who did not receive it, nearly 14%. After a recommendation to pause its use, the share of intensive-care flu patients getting the drug fell from more than 80% to under 10%.",
+why:"It is a reminder that treatments used out of habit need proper testing, and it may change intensive-care practice just as the northern winter flu season gets going.",
+caveat:"The findings apply only to critically ill patients, not to using the drug for milder flu or prevention. Doctors knew who received it, the groups were modest in size, and the release does not explain the higher death rate. Several authors report links to drug companies. This is not a reason to stop a prescribed medicine without asking a doctor.",
+links:[["Monash University release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156197"],["Paper: The Lancet","https://doi.org/10.1016/S0140-6736(26)02249-X"]]},
+{id:"hivgene",sec:"health",title:"One gene-therapy shot keeps an HIV-like virus at bay in infant monkeys",date:"16 Dec",level:"Deep dive",
+body:"People with HIV usually need daily medicine for life, because the virus rebounds when treatment stops. Researchers led by the Herbert Wertheim UF Scripps Institute tested a single injection that turns the body into its own drug factory. A harmless virus delivered genes for two HIV-blocking proteins, one an antibody and the other antibody-like, to infant macaques infected with SHIV, a laboratory relative of HIV. More than three-quarters of treated animals went on making the proteins, some for over two years, and the virus stayed under control after the usual drugs were stopped.",
+why:"Children born with HIV face a lifetime of treatment. A one-off therapy that works early could spare them that, especially where daily medicine is hard to come by.",
+caveat:"This is an early proof of concept in monkeys, and it still has to be tested in people. Several authors have financial interests in a company linked to the technology or consult for an HIV drug maker. The paper came out on 9 December.",
+links:[["UF Health release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156488"],["Paper: Science Translational Medicine","https://doi.org/10.1126/scitranslmed.aei2422"]]},
+{id:"msburden",sec:"health",title:"Deaths linked to multiple sclerosis have risen in the US since 1990",date:"16 Dec",level:"Beginner",
+body:"A study of three decades of data finds that multiple sclerosis, a disease in which the immune system attacks the nerves' protective coating, is taking a growing toll in the United States. By 2021 about 100 in every 100,000 people had it, 5% more than in 1990. The rate of healthy years lost rose 11%, and the death rate rose 44% to 0.81 per 100,000. Women carried about twice the burden of men, and northern states such as Montana fared far worse than southern ones such as Mississippi. Growth slowed after 2005.",
+why:"Knowing where and in whom the burden is greatest helps health services decide where specialist care is needed most.",
+caveat:"The study describes trends and does not explain them. The figures are modelled estimates, MS may be missed in people with poor access to healthcare, and differences by race and ethnicity could not be examined.",
+links:[["American Academy of Neurology release (EurekAlert!)","https://www.eurekalert.org/news-releases/1155507"],["Paper: Neurology","https://www.neurology.org/doi/10.1212/WNL.0000000000218772"]]},
+{id:"chimney",sec:"earth",title:"A hidden 'chimney' lifts deep Antarctic water two kilometres up in the Atlantic",date:"16 Dec",level:"Deep dive",
+body:"Cold, dense water sinks around Antarctica and creeps north along the ocean floor. How it gets back up is one of oceanography's long-running puzzles. A team led by Marie-Jose Messias at the University of Exeter followed a harmless tracer chemical released 4,000 metres down in the Brazil Basin in 1996. It travelled along a deep gash in the seabed, the Rio de Janeiro Fracture Zone, and then climbed more than 2,000 metres on the eastern side of the Mid-Atlantic Ridge. The release calls it the largest rise of abyssal water yet discovered.",
+why:"Deep water stores heat and carbon for long periods. A shortcut back towards the surface means part of the ocean's great circulation may turn over faster than scientists assumed.",
+caveat:"The summary we read gives no figure for how much faster, and no uncertainty ranges. The work traces one route, so it is not evidence about whether the Atlantic circulation is weakening.",
+links:[["University of Exeter release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156164"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11426-2"]]},
+{id:"recycling",sec:"earth",title:"Recycled metal is greener, but much of its carbon is counted abroad",date:"16 Dec",level:"Beginner",
+body:"Recycling metal takes much less energy than mining it: a tonne of recycled aluminium produces about 2.6 tonnes of CO2, against 11.5 tonnes when newly mined. But a study led from University College London, covering 160 countries and regions, finds that 24–41% of recycling's emissions occur outside the country doing the recycling, along its supply chain. Metal recycling was linked to 1.17 billion tonnes of CO2 in 2017, of which about 333 million tonnes fell in other countries. The UK was a net importer of these hidden emissions, at 5.9 million tonnes.",
+why:"As countries race to secure metals for clean energy, national carbon accounts that miss these flows could make recycling look cleaner in some places than it really is.",
+caveat:"The figures come from a model and use 2017 data. The authors stress that the numbers track where emissions happen, not who is to blame, and that international trade in scrap has real benefits.",
+links:[["UCL release (EurekAlert!)","https://www.eurekalert.org/news-releases/1155845"],["Paper: Nature","https://doi.org/10.1038/s41586-026-11371-0"]]},
+{id:"overshoot",sec:"earth",title:"Protecting nature could halve the time spent above 1.5°C",date:"16 Dec",level:"Deep dive",
+body:"Many climate scenarios now expect warming to pass 1.5°C before coming back down. A study by Conservation International, the Potsdam Institute for Climate Impact Research and Global Optimism looked at how far better use of land could shorten that overshoot. With ambitious protection and restoration of forests, peatlands and mangroves, better farming and less food waste, time above 1.5°C fell from 68 years to 32, and peak warming was 0.06–0.13°C lower. Land use would switch from emitting about 10.5 billion tonnes of CO2-equivalent a year to absorbing around 6 billion by 2050.",
+why:"Every extra year of overshoot raises the risk of lasting damage, and the study suggests much of this action is cheaper than removing carbon with machines.",
+caveat:"These are scenarios, not forecasts, and depend on very fast action. The authors say nature cannot replace cutting fossil fuels, and the lead organisation campaigns for nature conservation.",
+links:[["Conservation International release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156176"],["Paper: Nature Communications","https://doi.org/10.1038/s41467-026-79964-x"]]},
+{id:"chiral",sec:"chem",title:"One catalyst, seven reactions: a shortcut to 'handed' molecules",date:"17 Dec",level:"Deep dive",
+body:"Many medicines are chiral, meaning they come in left- and right-handed forms that can behave very differently in the body. Making just one form can be slow and costly. Chemists led by Jin-Quan Yu at Scripps Research, with colleagues at the Chinese University of Hong Kong, have built a palladium catalyst that carries out seven different reactions on one common starting material, each selecting for handedness. Five can be run one after another, giving 12 pairings. The team also stumbled on a new way to make chiral epoxides, reactive building blocks that usually need a different kind of starting material.",
+why:"Drug hunters like complex 3D molecules but often avoid them because they are hard to make, so flexible, reusable chemistry could widen the choice of compounds to test.",
+caveat:"This is a laboratory method, not a new drug, and the team still needs to widen the range of starting materials for the epoxide reaction. The paper was published on 3 December.",
+links:[["Scripps Research release (EurekAlert!)","https://www.eurekalert.org/news-releases/1156577"],["Paper: Science","https://doi.org/10.1126/science.aeh7574"]]},
+{id:"chlorine",sec:"chem",title:"Why a pinch of chlorine makes a workhorse petrol catalyst better",date:"15 Dec",level:"Deep dive",
+body:"Refineries use a form of aluminium oxide treated with chlorine to turn crude-oil fractions into higher-grade fuel. The usual explanation was that chlorine makes the surface more acidic. After a multi-year study, researchers at the University of Oklahoma and Tufts University, working with the company Phillips 66, say that is not what happens. Chlorine left the energy needed to release a proton unchanged. Instead it creates a small electrical imbalance on the surface that steadies molecules at the critical halfway point of the reaction, so the reaction goes faster.",
+why:"Knowing the real mechanism lets chemists design better catalysts deliberately instead of by trial and error, potentially for processes well beyond petrol.",
+caveat:"It explains an existing catalyst and does not deliver a new one. The university's account gives no performance figures, and an oil company was a partner in the work.",
+links:[["University of Oklahoma","https://www.ou.edu/news/articles/2026/december/ou-researchers-reshape-understanding-of-widely-used-chemical-catalyst"],["Paper: Nature Catalysis","https://doi.org/10.1038/s41929-026-01651-3"]]},
+{id:"aiproofs",sec:"maths",title:"AI maths proofs check out, but hiding how they work angers mathematicians",date:"17 Dec",level:"Deep dive",
+body:"Last week's issue mentioned an announced but unreleased AI proof of the abc conjecture. Quanta now reports that it was one of 41 results from Levent Alpöge of Anthropic, given privately to MIT's Andrew Sutherland as about 14.5 million lines of Lean, a language that lets computers check proofs. Sutherland believes all 41 statements are formally correct. However, names in the code had been scrambled, reportedly to avoid leaking details of an internal AI model, and one mathematician, Daniel Litt, called Anthropic's conduct 'anti-scientific'. On 16 December Sutherland released more readable versions and identified 60 further theorems buried inside. OpenAI meanwhile announced its own results, including a claimed proof of Beal's conjecture.",
+why:"A proof is meant to explain why something is true as well as that it is true. If machines produce correct proofs that nobody can read, mathematics has to decide what counts as understanding.",
+caveat:"Quanta does not describe any of these results as peer-reviewed, though it says mathematicians appear on track to accept Alpöge's. Bias note: this digest is written by Claude, an Anthropic AI, and Anthropic's conduct is at the centre of this story, so the summary relies on Quanta's independent reporting. Quanta says Anthropic did not respond to its request for comment.",
+links:[["Quanta Magazine","https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/"]]},
+{id:"boty",sec:"maths",title:"Science names AI's transformation of maths its Breakthrough of the Year",date:"17 Dec",level:"Beginner",
+body:"Each December the journal Science picks the year's most important scientific advance. For 2026 it chose the arrival of artificial intelligence in pure mathematics. AI systems produced hundreds of mathematical manuscripts during the year and, in the journal's careful wording, 'reportedly' solved the 167-year-old Riemann hypothesis, a famous question about prime numbers. The journal also sets out the worries: researchers' livelihoods, unequal access to computing power, and results piling up faster than people can digest them.",
+why:"It marks how quickly the subject has changed, and how the debate has moved from whether AI can do serious maths to what role human mathematicians will play.",
+caveat:"This is an editorial choice, not a new finding. Science itself notes that many of these proofs are very hard to interpret and have not been rigorously and independently verified. Bias note: this digest is written by Claude, made by Anthropic, one of the companies working on AI mathematics.",
+links:[["AAAS release (EurekAlert!)","https://www.eurekalert.org/news-releases/1155717"]]},
+{id:"aisuper",sec:"comp",title:"AI predicts a new superconductor, and its temperature, before it is tested",date:"16 Dec",level:"Deep dive",
+body:"Finding superconductors has usually relied on intuition and luck. A Cornell-led team trained a purpose-built AI model on about a century of published measurements, then used it to predict that a compound of platinum, lead and bismuth, PtPb3Bi, would superconduct at 2.93 K. Chemists at Princeton grew the crystal and measured 2.98 K. Of 67 chemical properties considered, just four were enough to predict almost as well, with differences in how strongly atoms attract electrons as the key clue. A search of about 185,000 known crystals flagged more than 1,000 predicted to work above 10 K, with no earlier report of superconductivity.",
+why:"The model offers a chemical rule that people can understand as well as an answer, which makes it more useful for guiding the search for better materials.",
+caveat:"The new material needs temperatures near absolute zero, so it is a test of the method rather than a practical advance. The 1,000-plus candidates are untested, and the claim to be first at matching prediction and measurement this closely is the university's own.",
+links:[["Cornell University release (EurekAlert!)","https://www.eurekalert.org/news-releases/1155648"],["Paper: Nature Materials","https://doi.org/10.1038/s41563-026-02819-9"]]}
+],
+sky:{intro:"The solstice falls on Monday, and then the days slowly start to lengthen. A big, bright Moon dominates Christmas week, so this is a time for planets and Moon-watching rather than faint galaxies. Times are GMT.",
+rows:[
+["All week","The planets","Yellowish Saturn is well placed in the south in the evening. Very bright Jupiter rises in the east later on, with reddish Mars nearby, and both are high before dawn. Brilliant Venus shines in the east before sunrise."],
+["Mon 21 Dec","Winter solstice","At 20:50 GMT the Sun reaches its most southerly point in the sky, giving the UK its shortest day of the year."],
+["Mon 21 Dec","Moon meets the Pleiades","The bright waxing Moon is close to the Pleiades star cluster during the evening, passing in front of some of its northern stars from about 22:00. Use binoculars, as moonlight will swamp the fainter stars."],
+["Tue 22 Dec","Ursid meteor shower","The peak is expected at around 22:00. This is a minor shower of perhaps 5–10 meteors an hour at best, and the nearly full Moon will hide many of them."],
+["Thu 24 Dec","Full 'Cold Moon'","The Moon is full at 01:28, in the early hours of Christmas Eve. It is the closest full Moon of 2026, a 'supermoon', so look on the night of the 23rd or again on Christmas Eve evening."],
+["27–28 Dec","Moon, Jupiter, Mars and Regulus","From late evening on the 27th until dawn on the 28th, the waning Moon joins bright Jupiter, reddish Mars and the star Regulus. No equipment needed."],
+["Wed 30 Dec","Last-quarter Moon","Last quarter is at 18:59. The Moon now rises around the middle of the night, leaving the evenings darker for stargazing."]],
+tip:"Looking ahead: the Quadrantid meteor shower should peak in the early hours of Monday 4 January, probably between about 1am and 6am GMT, with only a thin crescent Moon. The peak is short, so it is worth setting an alarm if the forecast is clear."},
+photo:{title:"A turning point for the ELT",date:"14 Dec",
+body:"ESO's latest Picture of the Week is a video, and this is a still from it: the link opens the full clip. It shows the dome of the Extremely Large Telescope on Cerro Armazones in Chile making a half turn, driven entirely by electricity for the first time. The dome is about 80 metres tall and 93 metres across, weighs more than 6,000 tonnes and rides on 36 trolleys. This first test on 9 November was deliberately slow and took around 100 minutes; in normal use the same turn should take about a minute and a half. The dome is due to be finished in 2027, with first light through a test camera planned for 2029.",
+credit:"ESO/Cimolai",
+url:"https://www.eso.org/public/videos/potw2650a/",img:"https://cdn.eso.org/videos/videoframe/potw2650a.jpg"},
+note:"Every story was checked against its source on 20 December 2026. Summaries are written in our own words. Follow the links for the full articles and the original research."},
+
 {no:4,date:"2026-12-13",range:"7–13 December 2026",
 pick:"bhpair",
 stories:[
@@ -647,24 +774,24 @@ document.getElementById("photoBody").innerHTML=`<h3 style="font-size:22px;margin
 const past=ISSUES.slice(1);
 document.getElementById("archList").innerHTML=past.length?past.map(iss=>`<details><summary>Issue ${iss.no} · ${esc(fmt(iss.date))} · ${iss.stories.length} stories</summary>${secHtml(iss)}</details>`).join(""):`<p>This is the first issue. Next Sunday's issue will appear above, and this one will move here.</p>`;
 document.getElementById("footNote").textContent=cur.note+" Science Weekly Digest is compiled by Claude every Sunday morning and published at customroaming.github.io/science-weekly.";
-/* Closest confirmed supermassive black hole pair, MG B2016+112: separation scale (Editor's pick, Issue 4) */
+/* Record superconducting temperatures under pressure: La-Sc-H vs La-H (Editor's pick, Issue 5) */
 const s=document.getElementById("zsvg");
 const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
-let g="";let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;for(let i=0;i<70;i++){g+=`<circle cx="${(rnd()*W).toFixed(1)}" cy="${(rnd()*H).toFixed(1)}" r="${(rnd()*1.1+.3).toFixed(2)}" fill="#f3efe2" opacity="${(rnd()*.5+.15).toFixed(2)}"/>`}
-/* linear scale in light-years: 0 to 600 */
-const nw=W<520;const pad=nw?22:36;const x0=pad,x1=W-pad-14;const k=(x1-x0)/600;const y=H/2+6;
-g+=`<text x="${x0}" y="24" fill="#c9cde0" font-size="13">${nw?"MG B2016+112 · universe ≈2 billion yrs old":"MG B2016+112 · seen when the universe was ≈2 billion years old"}</text>`;
-/* the pair */
-g+=`<line x1="${x0}" x2="${x0+570*k}" y1="${y}" y2="${y}" stroke="#ffcf5a" stroke-width="2" stroke-dasharray="5 4"/>`;
-[x0,x0+570*k].forEach(x=>{g+=`<circle cx="${x}" cy="${y}" r="13" fill="#ffcf5a" opacity=".18"/><circle cx="${x}" cy="${y}" r="8" fill="#0b0e1a" stroke="#ffcf5a" stroke-width="2"/>`});
-g+=`<text x="${x0+285*k}" y="${y-20}" fill="#f3efe2" font-size="14" text-anchor="middle">${nw?"570 light-years apart (on the sky)":"570 light-years apart (as seen on the sky)"}</text>`;
-g+=`<text x="${x0+285*k}" y="${y+28}" fill="#9aa0b8" font-size="12" text-anchor="middle">each black hole ≥ 10 million Suns</text>`;
-/* bound threshold */
-const yb=y+62;g+=`<line x1="${x0}" x2="${x0+100*k}" y1="${yb}" y2="${yb}" stroke="#c9cde0" stroke-width="4"/><text x="${x0+100*k+8}" y="${yb+4}" fill="#9aa0b8" font-size="12">${nw?"≈100 ly: needed to be bound":"≈100 ly: they must get well inside this to be bound"}</text>`;
+let g="";let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;for(let i=0;i<70;i++){g+=`<circle cx="${(rnd()*W).toFixed(1)}" cy="${(rnd()*H).toFixed(1)}" r="${(rnd()*1.1+.3).toFixed(2)}" fill="#f3efe2" opacity="${(rnd()*.35+.1).toFixed(2)}"/>`}
+/* linear temperature scale in kelvin: 0 to 300 */
+const nw=W<520;const pad=nw?14:30;const x0=pad,x1=W-pad;const k=(x1-x0)/300;const X=t=>x0+t*k;const ya=H-44;
+g+=`<text x="${x0}" y="22" fill="#c9cde0" font-size="13">${nw?"Superconducting up to… (extreme pressure)":"Highest superconducting temperatures, all under extreme pressure"}</text>`;
+/* freezing point of water */
+g+=`<line x1="${X(273)}" x2="${X(273)}" y1="36" y2="${H*.54+24}" stroke="#8fd3ff" stroke-width="1.5" stroke-dasharray="4 4"/><text x="${X(273)-6}" y="46" fill="#8fd3ff" font-size="12" text-anchor="end">water freezes, 0°C</text>`;
+const bar=(y,t,col,name,val)=>{g+=`<text x="${x0}" y="${y-7}" fill="#f3efe2" font-size="13">${name}</text><rect x="${x0}" y="${y}" width="${t*k}" height="20" rx="4" fill="${col}"/><text x="${X(t)-8}" y="${y+15}" fill="#0b0e1a" font-size="13" font-weight="600" text-anchor="end">${val}</text>`};
+const y1=H*.3,y2=H*.54;
+bar(y1,250,"#9aa0b8",nw?"Previous record: La–H":"Previous record: lanthanum–hydrogen","≈250 K (−23°C)");
+bar(y2,270,"#ffcf5a",nw?"New: La–Sc–H":"New: lanthanum–scandium–hydrogen","≈270 K (−3°C)");
+/* one team's occasional, disputed 287 K signal */
+g+=`<circle class="zero" cx="${X(287)}" cy="${y2+10}" r="6" fill="none" stroke="#ffcf5a" stroke-width="2"/><text x="${x1}" y="${y2+39}" fill="#c9cde0" font-size="12" text-anchor="end">○ 287 K (14°C): seen by one team, disputed</text>`;
 /* axis */
-const ya=yb+26;g+=`<line x1="${x0}" x2="${x1}" y1="${ya}" y2="${ya}" stroke="#3a4470"/>`;
-for(let t=0;t<=600;t+=100){const x=x0+t*k;g+=`<line x1="${x}" x2="${x}" y1="${ya-4}" y2="${ya+4}" stroke="#3a4470"/><text x="${x}" y="${ya+18}" fill="#9aa0b8" font-size="11" text-anchor="${t===600?"end":"middle"}">${t===600?"600 ly":t}</text>`}
-g+=``;
+g+=`<line x1="${x0}" x2="${x1}" y1="${ya}" y2="${ya}" stroke="#3a4470"/>`;
+for(let t=0;t<=300;t+=50){const x=X(t);g+=`<line x1="${x}" x2="${x}" y1="${ya-4}" y2="${ya+4}" stroke="#3a4470"/><text x="${x}" y="${ya+18}" fill="#9aa0b8" font-size="11" text-anchor="${t===300?"end":t===0?"start":"middle"}">${t===300?"300 K":t}</text>`}
 s.innerHTML=g};
 const ro=new ResizeObserver(draw);ro.observe(s);draw();
 /* Mira illustration */
